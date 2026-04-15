@@ -1,16 +1,62 @@
-# React + Vite
+# Azure & Ember: Recovery Companion App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive web application designed to guide users through a structured 14-day post-treatment skincare recovery journey. Built for high-end medical spa experiences such as chemical peels and microneedling recovery support.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🌿 Project Overview
 
-## React Compiler
+Azure & Ember Recovery Companion is a treatment-based recovery tracking system that helps users safely manage their skincare routine after dermatological procedures.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The app generates a **dynamic 14-day recovery calendar** based on:
+- Selected treatment type
+- Procedure date input
 
-## Expanding the ESLint configuration
+Each day provides:
+- Step-by-step skincare instructions
+- Recommended skincare products
+- Daily progress tracking
+- Skin condition check-ins
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## ✨ Key Features
+
+- 📅 **Dynamic 14-Day Recovery System**
+  - Automatically calculates recovery timeline based on procedure date
+
+- 🧠 **Treatment-Based Logic Engine**
+  - Different recovery protocols per treatment type (e.g. chemical peel, microneedling)
+
+- 🛍️ **Product Recommendation System**
+  - Mock Shopify-style product catalog
+  - Products linked to specific recovery stages
+
+- 📊 **Progress Tracking**
+  - Visual recovery progress bar
+  - “Today” highlighting for current recovery day
+
+- 🧪 **Daily Check-In System**
+  - Track skin condition (redness, peeling, sensitivity)
+  - Optional notes per day
+
+- 💾 **Persistent Session Storage**
+  - Saves recovery plan using localStorage
+
+- 📱 **Responsive UI**
+  - Mobile-first design optimized for real-world use
+
+---
+
+## 🛠️ Tech Stack
+
+- React (Vite)
+- JavaScript (ES6+)
+- HTML5 & CSS3
+- React Hooks (useState, useEffect)
+- LocalStorage API
+- Modular component architecture
+
+---
+
+## 📁 Project Structure
